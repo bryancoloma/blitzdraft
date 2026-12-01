@@ -68,9 +68,10 @@ def get_tiebreaker_data(week):
 
 
 def compute_actuals(games):
-    """Returns last game's total points, the top-scoring team abbr, and a name->abbr map."""
+    """Returns last game's total points, the top-scoring team abbr, a name->abbr map,
+    and a team_points map { abbr: points scored this week }."""
     if not games:
-        return None, None, {}
+        return None, None, {}, {}
 
     # name -> abbreviation map (so we can match full-name picks to abbreviations)
     name_to_abbr = {}
@@ -85,19 +86,24 @@ def compute_actuals(games):
         last_total = last_game["home_score"] + last_game["away_score"]
 
     # team that scored the most points across all games this week
+    # (top_team is only printed for reference; TB2 uses team_points below)
     top_team = None
     top_score = -1
+    team_points = {}   # each team plays once a week, so abbr -> its points that week
     for g in games:
         for abbr, score in [(g["home_abbr"], g["home_score"]), (g["away_abbr"], g["away_score"])]:
+            if score is not None:
+                team_points[abbr] = score
             if score is not None and score > top_score:
                 top_score = score
                 top_team = abbr
 
-    return last_total, top_team, name_to_abbr
+    return last_total, top_team, name_to_abbr, team_points
 
 
-def rank_players(tally, guesses, last_total, top_team, name_to_abbr):
-    """Rank players: most wins first, break ties by closest total-points guess, then most-points team.
+def rank_players(tally, guesses, last_total, team_points, name_to_abbr):
+    """Rank players: most wins first, break ties by closest total-points guess, then by
+    whose most-points team actually scored more.
     Genuinely-tied players (identical sort_key) get the SAME rank (co-winners)."""
 
     def sort_key(user_id):
@@ -108,14 +114,15 @@ def rank_players(tally, guesses, last_total, top_team, name_to_abbr):
         guess = g.get("guess")
         guess_diff = abs(guess - last_total) if (guess is not None and last_total is not None) else 9999
 
-        # tiebreaker 2: did they correctly pick the top-scoring team?
-        # convert their full-name pick to an abbreviation, then compare to top_team
+        # tiebreaker 2: how many points did their "most points" team actually score?
+        # (higher = better). Convert their full-name pick to an abbreviation first.
+        # No pick, or a team that didn't play, = -1 so it loses to any real score.
         picked_name = g.get("most_points_team")
         picked_abbr = name_to_abbr.get(picked_name) if picked_name else None
-        got_top_team = 1 if (picked_abbr and top_team and picked_abbr == top_team) else 0
+        picked_points = team_points.get(picked_abbr, -1) if picked_abbr else -1
 
-        # sort: most wins, then smallest guess_diff, then got_top_team
-        return (-wins, guess_diff, -got_top_team)
+        # sort: most wins, then smallest guess_diff, then most points by their picked team
+        return (-wins, guess_diff, -picked_points)
 
     ranked = sorted(tally.keys(), key=sort_key)
 
@@ -149,10 +156,10 @@ def main():
 
     # tiebreaker data + actuals
     guesses, finished_games = get_tiebreaker_data(WEEK)
-    last_total, top_team, name_to_abbr = compute_actuals(finished_games)
+    last_total, top_team, name_to_abbr, team_points = compute_actuals(finished_games)
 
     # rank everyone (wins, then tiebreakers)
-    ranks = rank_players(tally, guesses, last_total, top_team, name_to_abbr)
+    ranks = rank_players(tally, guesses, last_total, team_points, name_to_abbr)
 
     rows = [
         {"user_id": user_id, "week": WEEK, "wins": wins, "rank": ranks[user_id]}
