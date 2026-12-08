@@ -100,7 +100,7 @@ function drawBoard() {
   topTeam.className = "sq-team sq-top-team";
   addLogo(topTeam, settings?.top_logo_url);
   const topName = document.createElement("span");
-  topName.textContent = settings?.top_team || "Top Team";
+  topName.textContent = settings?.top_team || "Home Team";
   topTeam.appendChild(topName);
   teamRow.appendChild(topTeam);
   table.appendChild(teamRow);
@@ -114,7 +114,7 @@ function drawBoard() {
   const sideName = document.createElement("span");
   sideName.className = "sq-vertical";
   addLogo(sideName, settings?.side_logo_url);
-  sideName.append(settings?.side_team || "Side Team");
+  sideName.append(settings?.side_team || "Visitor Team");
   sideTeam.appendChild(sideName);
   headRow.appendChild(sideTeam);
 
