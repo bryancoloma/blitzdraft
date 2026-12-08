@@ -114,7 +114,7 @@ function drawBoard() {
   const sideName = document.createElement("span");
   sideName.className = "sq-vertical";
   addLogo(sideName, settings?.side_logo_url);
-  sideName.append(settings?.side_team || "Visitor Team");
+  sideName.append(settings?.side_team || "Away Team");
   sideTeam.appendChild(sideName);
   headRow.appendChild(sideTeam);
 

@@ -170,7 +170,7 @@ async function loadSquaresAdmin() {
         <label>Number bar color <input type="color" id="topColor"></label>
       </div>
       <div class="sq-admin-card">
-        <strong>Visitor team</strong>
+        <strong>Away team</strong>
         <span class="sq-admin-sub">(down the left)</span>
         ${logoPreview(settings.side_logo_url)}
         <input type="file" accept="image/*" id="sideLogoFile">
@@ -318,7 +318,7 @@ function logoPreview(url) {
 function showNumbersInfo(settings) {
   const el = document.getElementById("squaresNumbersInfo");
   if (settings.top_numbers) {
-    el.textContent = `Drawn — home: ${settings.top_numbers.join(" ")} | visitor: ${settings.side_numbers.join(" ")}. Board is locked for new picks.`;
+    el.textContent = `Drawn — home: ${settings.top_numbers.join(" ")} | away: ${settings.side_numbers.join(" ")}. Board is locked for new picks.`;
   } else {
     el.textContent = "Not drawn yet. Players can still pick boxes. Randomize once the board fills up.";
   }
