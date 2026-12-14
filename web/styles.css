@@ -688,3 +688,10 @@ tr.me td {
 tr.me td:first-child { border-left: 3px solid #f59e0b; }
 tr.me td:last-child { border-right: 3px solid #f59e0b; }
 tr.me td:not(.correct):not(.wrong) { background-color: #fef9c3; }
+
+/* team season record beside the name on the Picks page (a bit smaller than the name) */
+.team-record {
+  font-size: 0.7em;
+  margin-left: 6px;
+  opacity: 0.75;
+}

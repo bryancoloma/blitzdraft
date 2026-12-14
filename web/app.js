@@ -76,10 +76,10 @@ async function fetchGames() {
     row.className = "game";
 
     const awayBtn = document.createElement("button");
-    awayBtn.textContent = game.away_team;
+    setTeamLabel(awayBtn, game.away_team, game.away_record);
 
     const homeBtn = document.createElement("button");
-    homeBtn.textContent = game.home_team;
+    setTeamLabel(homeBtn, game.home_team, game.home_record);
 
     if (isLocked) {
       awayBtn.disabled = true;
@@ -403,3 +403,14 @@ async function showAdminLink() {
 }
 
 showAdminLink();
+// Team button label: the team name, plus its season record in smaller text
+// (e.g. "San Francisco 49ers (12-1)"). Uses textContent so names can't inject HTML.
+function setTeamLabel(btn, teamName, record) {
+  btn.textContent = teamName;
+  if (record) {
+    const rec = document.createElement("span");
+    rec.className = "team-record";
+    rec.textContent = `(${record})`;
+    btn.appendChild(rec);
+  }
+}

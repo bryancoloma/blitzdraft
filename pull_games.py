@@ -41,6 +41,11 @@ def parse_game(event):
     home_score = int(home["score"]) if home.get("score") not in (None, "") else None
     away_score = int(away["score"]) if away.get("score") not in (None, "") else None
 
+    # season record like "12-1" (ESPN's "total" record entry). None if ESPN has none yet.
+    def overall_record(team):
+        rec = next((r for r in team.get("records", []) if r.get("type") == "total"), None)
+        return rec.get("summary") if rec else None
+
     # winner only once the game is final
     winner = None
     if final:
@@ -58,6 +63,8 @@ def parse_game(event):
         "away_team":   away["team"]["displayName"],
         "away_abbr":   away["team"]["abbreviation"],
         "away_logo":   away["team"].get("logo"),
+        "home_record": overall_record(home),
+        "away_record": overall_record(away),
         "home_score":  home_score,
         "away_score":  away_score,
         "final":       final,
