@@ -1,0 +1,2262 @@
+{
+  "games": [
+    {
+      "id": "401873154",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "home_team": "Dallas Cowboys",
+      "home_abbr": "DAL",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "away_team": "Jacksonville Jaguars",
+      "away_abbr": "JAX",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "home_score": 24,
+      "away_score": 30,
+      "final": true,
+      "winner": "JAX",
+      "home_record": "5-10",
+      "away_record": "11-4"
+    },
+    {
+      "id": "401873141",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "home_team": "Chicago Bears",
+      "home_abbr": "CHI",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "away_team": "Green Bay Packers",
+      "away_abbr": "GB",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "home_score": 21,
+      "away_score": 19,
+      "final": true,
+      "winner": "CHI",
+      "home_record": "12-3",
+      "away_record": "8-7"
+    },
+    {
+      "id": "401873142",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "home_team": "Denver Broncos",
+      "home_abbr": "DEN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "away_team": "Buffalo Bills",
+      "away_abbr": "BUF",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+      "home_score": 20,
+      "away_score": 24,
+      "final": true,
+      "winner": "BUF",
+      "home_record": "11-4",
+      "away_record": "13-2"
+    },
+    {
+      "id": "401873150",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "Miami Dolphins",
+      "home_abbr": "MIA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "away_team": "Los Angeles Chargers",
+      "away_abbr": "LAC",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "home_score": 20,
+      "away_score": 22,
+      "final": true,
+      "winner": "LAC",
+      "home_record": "1-14",
+      "away_record": "3-12"
+    },
+    {
+      "id": "401873148",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "New Orleans Saints",
+      "home_abbr": "NO",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+      "away_team": "Arizona Cardinals",
+      "away_abbr": "ARI",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "home_score": 41,
+      "away_score": 16,
+      "final": true,
+      "winner": "NO",
+      "home_record": "5-10",
+      "away_record": "4-11"
+    },
+    {
+      "id": "401873151",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "New York Jets",
+      "home_abbr": "NYJ",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "away_team": "New England Patriots",
+      "away_abbr": "NE",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "home_score": 34,
+      "away_score": 0,
+      "final": true,
+      "winner": "NYJ",
+      "home_record": "6-9",
+      "away_record": "8-7"
+    },
+    {
+      "id": "401873144",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "Pittsburgh Steelers",
+      "home_abbr": "PIT",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "away_team": "Carolina Panthers",
+      "away_abbr": "CAR",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+      "home_score": 6,
+      "away_score": 16,
+      "final": true,
+      "winner": "CAR",
+      "home_record": "8-6-1",
+      "away_record": "9-6"
+    },
+    {
+      "id": "401873140",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "home_team": "Philadelphia Eagles",
+      "home_abbr": "PHI",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+      "away_team": "Houston Texans",
+      "away_abbr": "HOU",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "home_score": 13,
+      "away_score": 17,
+      "final": true,
+      "winner": "HOU",
+      "home_record": "4-11",
+      "away_record": "6-9"
+    },
+    {
+      "id": "401873149",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "Baltimore Ravens",
+      "home_abbr": "BAL",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "away_team": "Cleveland Browns",
+      "away_abbr": "CLE",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+      "home_score": 23,
+      "away_score": 20,
+      "final": true,
+      "winner": "BAL",
+      "home_record": "5-9-1",
+      "away_record": "8-7"
+    },
+    {
+      "id": "401873152",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "home_team": "Las Vegas Raiders",
+      "home_abbr": "LV",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "away_team": "Tennessee Titans",
+      "away_abbr": "TEN",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+      "home_score": 16,
+      "away_score": 10,
+      "final": true,
+      "winner": "LV",
+      "home_record": "6-9",
+      "away_record": "3-12"
+    },
+    {
+      "id": "401873153",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "home_team": "Kansas City Chiefs",
+      "home_abbr": "KC",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+      "away_team": "San Francisco 49ers",
+      "away_abbr": "SF",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "home_score": 20,
+      "away_score": 9,
+      "final": true,
+      "winner": "KC",
+      "home_record": "10-5",
+      "away_record": "13-2"
+    },
+    {
+      "id": "401873155",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "home_team": "Detroit Lions",
+      "home_abbr": "DET",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+      "away_team": "New York Giants",
+      "away_abbr": "NYG",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+      "home_score": 17,
+      "away_score": 10,
+      "final": true,
+      "winner": "DET",
+      "home_record": "12-3",
+      "away_record": "8-6-1"
+    },
+    {
+      "id": "401873143",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "home_team": "Seattle Seahawks",
+      "home_abbr": "SEA",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "away_team": "Los Angeles Rams",
+      "away_abbr": "LAR",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "home_score": 20,
+      "away_score": 13,
+      "final": true,
+      "winner": "SEA",
+      "home_record": "10-5",
+      "away_record": "8-7"
+    },
+    {
+      "id": "401873145",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-26T21:30:00+00:00",
+      "home_team": "Indianapolis Colts",
+      "home_abbr": "IND",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "away_team": "Cincinnati Bengals",
+      "away_abbr": "CIN",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "home_score": 23,
+      "away_score": 41,
+      "final": true,
+      "winner": "CIN",
+      "home_record": "4-11",
+      "away_record": "10-5"
+    },
+    {
+      "id": "401873147",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "home_team": "Minnesota Vikings",
+      "home_abbr": "MIN",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "away_team": "Washington Commanders",
+      "away_abbr": "WSH",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "home_score": 10,
+      "away_score": 17,
+      "final": true,
+      "winner": "WSH",
+      "home_record": "10-5",
+      "away_record": "7-7-1"
+    },
+    {
+      "id": "401873146",
+      "week": 16,
+      "season_type": 2,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home_team": "Atlanta Falcons",
+      "home_abbr": "ATL",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+      "away_team": "Tampa Bay Buccaneers",
+      "away_abbr": "TB",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+      "home_score": 9,
+      "away_score": 26,
+      "final": true,
+      "winner": "TB",
+      "home_record": "4-11",
+      "away_record": "6-9"
+    }
+  ],
+  "scores": [
+    {
+      "id": 12597,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "week": 16,
+      "wins": 12,
+      "rank": 5
+    },
+    {
+      "id": 12598,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "week": 16,
+      "wins": 9,
+      "rank": 14
+    },
+    {
+      "id": 12561,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "week": 16,
+      "wins": 11,
+      "rank": 8
+    },
+    {
+      "id": 12564,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "week": 16,
+      "wins": 10,
+      "rank": 10
+    },
+    {
+      "id": 12563,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "week": 16,
+      "wins": 12,
+      "rank": 4
+    },
+    {
+      "id": 12601,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "week": 16,
+      "wins": 11,
+      "rank": 7
+    },
+    {
+      "id": 12663,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "week": 16,
+      "wins": 10,
+      "rank": 12
+    },
+    {
+      "id": 12557,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "week": 16,
+      "wins": 11,
+      "rank": 9
+    },
+    {
+      "id": 12588,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "week": 16,
+      "wins": 11,
+      "rank": 6
+    },
+    {
+      "id": 12558,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "week": 16,
+      "wins": 9,
+      "rank": 13
+    },
+    {
+      "id": 12587,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "week": 16,
+      "wins": 13,
+      "rank": 2
+    },
+    {
+      "id": 12556,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "week": 16,
+      "wins": 10,
+      "rank": 10
+    },
+    {
+      "id": 12635,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "week": 16,
+      "wins": 12,
+      "rank": 3
+    },
+    {
+      "id": 12636,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "week": 16,
+      "wins": 14,
+      "rank": 1
+    }
+  ],
+  "tiebreakers": [
+    {
+      "id": 451,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "week": 16,
+      "guess": 55,
+      "most_points_team": "Carolina Panthers"
+    },
+    {
+      "id": 456,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "week": 16,
+      "guess": 43,
+      "most_points_team": "Cincinnati Bengals"
+    },
+    {
+      "id": 458,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "week": 16,
+      "guess": 34,
+      "most_points_team": "Buffalo Bills"
+    },
+    {
+      "id": 462,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "week": 16,
+      "guess": 59,
+      "most_points_team": "Carolina Panthers"
+    },
+    {
+      "id": 461,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "week": 16,
+      "guess": 44,
+      "most_points_team": "Jacksonville Jaguars"
+    },
+    {
+      "id": 465,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "week": 16,
+      "guess": 36,
+      "most_points_team": "Buffalo Bills"
+    },
+    {
+      "id": 466,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "week": 16,
+      "guess": 50,
+      "most_points_team": "Cincinnati Bengals"
+    },
+    {
+      "id": 457,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "week": 16,
+      "guess": 50,
+      "most_points_team": "Cincinnati Bengals"
+    },
+    {
+      "id": 463,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "week": 16,
+      "guess": 46,
+      "most_points_team": "Buffalo Bills"
+    },
+    {
+      "id": 453,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "week": 16,
+      "guess": 45,
+      "most_points_team": "Minnesota Vikings"
+    },
+    {
+      "id": 469,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "week": 16,
+      "guess": 46,
+      "most_points_team": null
+    },
+    {
+      "id": 455,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "week": 16,
+      "guess": 49,
+      "most_points_team": "Cincinnati Bengals"
+    },
+    {
+      "id": 449,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "week": 16,
+      "guess": 43,
+      "most_points_team": "Cincinnati Bengals"
+    },
+    {
+      "id": 452,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "week": 16,
+      "guess": 42,
+      "most_points_team": "Jacksonville Jaguars"
+    }
+  ],
+  "payments": [
+    {
+      "id": 29,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 49,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 98,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 118,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 302,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 344,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 345,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 346,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 347,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 348,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 349,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 350,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    },
+    {
+      "id": 351,
+      "user_id": "16f02317-1916-45d1-8b3f-177e62a903a6",
+      "week": 16,
+      "paid": false,
+      "dnp": true
+    },
+    {
+      "id": 353,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "week": 16,
+      "paid": true,
+      "dnp": false
+    }
+  ],
+  "picks": [
+    {
+      "id": 6806,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873140",
+      "picked_team": "PHI",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6807,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6808,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6809,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6810,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6811,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6812,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6813,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6814,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6815,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6816,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6817,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6818,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6819,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6820,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6821,
+      "user_id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-22T06:46:01.305022+00:00"
+    },
+    {
+      "id": 6928,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6929,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6930,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6976,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6977,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6978,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6979,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6980,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6981,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6982,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6983,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6984,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6985,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6986,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6987,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6988,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6989,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6990,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6961,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6962,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6963,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6871,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6872,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6873,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6874,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6875,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6876,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6877,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6878,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6879,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6880,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 6822,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6823,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6824,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6825,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873143",
+      "picked_team": "LAR",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6826,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6897,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6898,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6899,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873142",
+      "picked_team": "DEN",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6900,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6901,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6902,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6903,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6904,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6905,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6906,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873149",
+      "picked_team": "BAL",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6907,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6908,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873151",
+      "picked_team": "NYJ",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6909,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6910,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6911,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6827,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6828,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6829,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6830,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6831,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6832,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6833,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6834,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6835,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6774,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6915,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873140",
+      "picked_team": "PHI",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6785,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6786,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873152",
+      "picked_team": "TEN",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6787,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873153",
+      "picked_team": "KC",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6788,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873154",
+      "picked_team": "DAL",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6789,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873155",
+      "picked_team": "NYG",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6881,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6882,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6883,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6884,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6885,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6886,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6887,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873146",
+      "picked_team": "ATL",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6888,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6889,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873148",
+      "picked_team": "ARI",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6890,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6891,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6892,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6893,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6894,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6895,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6896,
+      "user_id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-22T15:39:17.843254+00:00"
+    },
+    {
+      "id": 6838,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6839,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6840,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6841,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6842,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6843,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6844,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6845,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6846,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6847,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6848,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6849,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6850,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6916,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6917,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6918,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6919,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6920,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6921,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6922,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6923,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6924,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6925,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6926,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6927,
+      "user_id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-23T18:18:06.791781+00:00"
+    },
+    {
+      "id": 6851,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6852,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6853,
+      "user_id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-22T13:15:59.248555+00:00"
+    },
+    {
+      "id": 6991,
+      "user_id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-23T23:42:28.661817+00:00"
+    },
+    {
+      "id": 6964,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873143",
+      "picked_team": "LAR",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6965,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6966,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 7004,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873146",
+      "picked_team": "ATL",
+      "created_at": "2026-12-24T02:06:57.718285+00:00"
+    },
+    {
+      "id": 6967,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6968,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6969,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6970,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873150",
+      "picked_team": "MIA",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6971,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6972,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6973,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6974,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 6975,
+      "user_id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-23T22:14:09.451721+00:00"
+    },
+    {
+      "id": 7014,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7015,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7016,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7017,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7018,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7019,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7020,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7021,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7022,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7023,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7024,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7025,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7026,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7027,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7028,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7029,
+      "user_id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-24T21:09:29.037329+00:00"
+    },
+    {
+      "id": 7030,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7031,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7032,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7033,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7034,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7035,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7036,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7037,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7038,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7039,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873149",
+      "picked_team": "BAL",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7040,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7041,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873151",
+      "picked_team": "NYJ",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7042,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7043,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7044,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 7045,
+      "user_id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-24T21:14:39.609124+00:00"
+    },
+    {
+      "id": 6912,
+      "user_id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-23T17:54:25.39767+00:00"
+    },
+    {
+      "id": 6836,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873154",
+      "picked_team": "DAL",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6837,
+      "user_id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "game_id": "401873155",
+      "picked_team": "NYG",
+      "created_at": "2026-12-22T07:48:17.279318+00:00"
+    },
+    {
+      "id": 6992,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873140",
+      "picked_team": "PHI",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 6993,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 6994,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 6995,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 7109,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873144",
+      "picked_team": "CAR",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 6996,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 7111,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 6997,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-24T00:18:34.975457+00:00"
+    },
+    {
+      "id": 7113,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7114,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7115,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7116,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873151",
+      "picked_team": "NE",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7117,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7118,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7119,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7120,
+      "user_id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-26T06:15:58.126416+00:00"
+    },
+    {
+      "id": 7094,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-25T03:37:37.141375+00:00"
+    },
+    {
+      "id": 7095,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-25T03:37:37.141375+00:00"
+    },
+    {
+      "id": 7096,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-25T03:37:37.141375+00:00"
+    },
+    {
+      "id": 7145,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873144",
+      "picked_team": "PIT",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7103,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-26T00:22:52.212082+00:00"
+    },
+    {
+      "id": 7147,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7104,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-26T00:22:52.212082+00:00"
+    },
+    {
+      "id": 7149,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7150,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873149",
+      "picked_team": "CLE",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7151,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7152,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873151",
+      "picked_team": "NYJ",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7153,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7154,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7155,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873154",
+      "picked_team": "DAL",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 7156,
+      "user_id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-27T14:19:39.179845+00:00"
+    },
+    {
+      "id": 6870,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873140",
+      "picked_team": "HOU",
+      "created_at": "2026-12-22T13:24:40.521047+00:00"
+    },
+    {
+      "id": 7168,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873152",
+      "picked_team": "LV",
+      "created_at": "2026-12-27T15:04:38.741427+00:00"
+    },
+    {
+      "id": 7169,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873153",
+      "picked_team": "SF",
+      "created_at": "2026-12-27T15:04:38.741427+00:00"
+    },
+    {
+      "id": 7170,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873154",
+      "picked_team": "JAX",
+      "created_at": "2026-12-27T15:04:38.741427+00:00"
+    },
+    {
+      "id": 7171,
+      "user_id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "game_id": "401873155",
+      "picked_team": "DET",
+      "created_at": "2026-12-27T15:04:38.741427+00:00"
+    },
+    {
+      "id": 6775,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873141",
+      "picked_team": "CHI",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6776,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873142",
+      "picked_team": "BUF",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6777,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873143",
+      "picked_team": "SEA",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6778,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873144",
+      "picked_team": "PIT",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6779,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873145",
+      "picked_team": "CIN",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6780,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873146",
+      "picked_team": "TB",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6781,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873147",
+      "picked_team": "MIN",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6782,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873148",
+      "picked_team": "NO",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6783,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873149",
+      "picked_team": "BAL",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    },
+    {
+      "id": 6784,
+      "user_id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "game_id": "401873150",
+      "picked_team": "LAC",
+      "created_at": "2026-12-22T06:13:00.595853+00:00"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "a9ca7e7c-339a-4e9c-b51b-95f9dc0a89f6",
+      "display_name": "Trash",
+      "actual_name": "Natasha Buraszeski",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "bac24cea-1c92-4a66-8018-3684b954cbda",
+      "display_name": "Purdy Good team",
+      "actual_name": "Peter",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "f64b1578-cc0e-457c-b634-0fa071c58993",
+      "display_name": "Shereceee",
+      "actual_name": "Sherece Cruz",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "c9ce2e1d-1985-439f-8a5d-9d5cb5e801c8",
+      "display_name": "EightyTu",
+      "actual_name": "Tu Nguyen",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "6a1e9dce-0335-4268-b2b0-a6f6e6f7fe92",
+      "display_name": "Test User",
+      "actual_name": null,
+      "is_admin": false,
+      "is_test": true
+    },
+    {
+      "id": "ceeb5824-a753-402f-ac46-33955dfc7331",
+      "display_name": "ShellBell",
+      "actual_name": "Shelley McKee ",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "a35bc3d9-d43c-45ba-9a90-e704fbc4d271",
+      "display_name": "a10s",
+      "actual_name": "Athens Abary",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "0abf214b-5a1d-428f-bb8f-a0ec4f051409",
+      "display_name": "El Chapo",
+      "actual_name": "Richard Conboy",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "16f02317-1916-45d1-8b3f-177e62a903a6",
+      "display_name": "5280-4-Life",
+      "actual_name": "Casey Turner ",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "9e32bab3-9893-416f-bb69-1125d1c15dfc",
+      "display_name": "Brrrrryan",
+      "actual_name": "Bryan Coloma",
+      "is_admin": true,
+      "is_test": false
+    },
+    {
+      "id": "ff8c3e6a-ec1b-48c1-b26a-37378dac7c93",
+      "display_name": "Kate the Great",
+      "actual_name": "Kate Nagy",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "d0deac45-6ddb-4829-b226-eed9040ca881",
+      "display_name": "Erryn",
+      "actual_name": "Erryn Guilfoyle",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "a5a126b5-cc70-4db9-93a6-59ce5c1a1b6a",
+      "display_name": "Going Beast Mode",
+      "actual_name": "Randy Covington",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "46781f6c-58da-48d7-978e-60ecf732d19e",
+      "display_name": "Scott\u2019s Tots",
+      "actual_name": "Samantha Scott",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "ab76ab25-b545-46c2-9535-f60f31df9fc5",
+      "display_name": "Gyurka",
+      "actual_name": "George Nagy",
+      "is_admin": false,
+      "is_test": false
+    },
+    {
+      "id": "a984c83a-42bb-4ea0-9c0c-578873185c07",
+      "display_name": "Nortonjd",
+      "actual_name": "John Norton",
+      "is_admin": false,
+      "is_test": false
+    }
+  ]
+}
